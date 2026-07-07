@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "verity",
+	"version": "${version}",
+	"name": "Verity",
+	"description": "A little helper friend... don't ask him about the village in the east.",
+	"authors": [
+		"You"
+	],
+	"contact": {},
+	"license": "CC0-1.0",
+	"icon": "assets/verity/textures/item/verity_box.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.verity.mod.VerityMod"
+		],
+		"client": [
+			"com.verity.mod.client.VerityModClient"
+		]
+	},
+	"mixins": [],
+	"depends": {
+		"fabricloader": ">=0.18.2",
+		"fabric-api": "*",
+		"minecraft": "1.21.11",
+		"java": ">=21"
+	}
+}
